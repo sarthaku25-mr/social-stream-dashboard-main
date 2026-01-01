@@ -1,73 +1,79 @@
-# Welcome to your Lovable project
+📊 Social Stream Dashboard
+A modern, customizable dashboard for aggregating and visualizing social media streams in real time. Built to help creators, marketers, and analysts monitor multiple platforms from a single interface.
 
-## Project info
+🚀 Features
+Multi-platform integration: Connect to Twitter/X, Instagram, YouTube, and more.
 
-**URL**: https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID
+Real-time updates: Stream posts, comments, and analytics live.
 
-## How can I edit this code?
+Customizable widgets: Choose layouts, filters, and themes.
 
-There are several ways of editing your application.
+Analytics view: Track engagement, growth, and sentiment.
 
-**Use Lovable**
+Responsive design: Works seamlessly across desktop and mobile.
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and start prompting.
+🛠️ Tech Stack
+Frontend: React / Next.js  (or your chosen framework)
 
-Changes made via Lovable will be committed automatically to this repo.
+Backend: Node.js  / Express
 
-**Use your preferred IDE**
+Database: MongoDB / PostgreSQL
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+Styling: TailwindCSS / CSS Grid
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+APIs: Social media platform APIs (Twitter, YouTube, Instagram, etc.)
 
-Follow these steps:
+📦 Installation
+Clone the repository:
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+bash
+git clone https://github.com/sarthaku25-mr/social-stream-dashboard-main.git
+cd social-stream-dashboard-main
+Install dependencies:
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
+bash
+npm install
+Run the development server:
 
-# Step 3: Install the necessary dependencies.
-npm i
-
-# Step 4: Start the development server with auto-reloading and an instant preview.
+bash
 npm run dev
-```
+⚙️ Configuration
+Create a .env file in the root directory and add your API keys:
 
-**Edit a file directly in GitHub**
+env
+TWITTER_API_KEY=your_key_here
+YOUTUBE_API_KEY=your_key_here
+INSTAGRAM_API_KEY=your_key_here
+📈 Usage
+Start the server with npm run dev.
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+Open http://localhost:3000 in your browser.
 
-**Use GitHub Codespaces**
+Connect your social accounts via the settings panel.
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+Customize your dashboard with widgets and filters.
 
-## What technologies are used for this project?
+🤝 Contributing
+Contributions are welcome!
 
-This project is built with:
+Fork the repo
 
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
+Create a feature branch (git checkout -b feature-name)
 
-## How can I deploy this project?
+Commit changes (git commit -m "Add feature")
 
-Simply open [Lovable](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and click on Share -> Publish.
+Push (git push origin feature-name)
 
-## Can I connect a custom domain to my Lovable project?
+Open a Pull Request
 
-Yes, you can!
+📜 License
+This project is licensed under the MIT License. See LICENSE for details.
 
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
+🔮 Roadmap
+Add support for TikTok & LinkedIn
 
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+Advanced sentiment analysis
+
+Exportable reports (PDF/CSV)
+
+Dark mode & theme customization
